@@ -1,0 +1,15 @@
+[package]
+name = "attend2win"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage= '0xb6a0a0f4323d0ade1a74bc08455bffc0672963e81001e7fa12c9903164b7c2e0'
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
